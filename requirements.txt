@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+transformers
+torch
+streamlit
+requests
+pandas
+plotly
+streamlit-mic-recorder
+python-dotenv
+scipy
+sounddevice
+librosa
