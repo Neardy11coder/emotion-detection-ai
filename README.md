@@ -2,7 +2,12 @@
 
 A production-ready, portfolio-grade AI application that detects multiple emotions from text with intensity scores, provides AI-driven suggestions, and tracks emotional trends over time.
 
-![App Snapshot](https://raw.githubusercontent.com/username/repo/main/docs/screenshot.png) *(Replace with your actual hosted image)*
+<img width="1900" height="928" alt="image" src="https://github.com/user-attachments/assets/d0cf6f83-abd0-42d4-b623-03c172129175" />
+<img width="1900" height="932" alt="image" src="https://github.com/user-attachments/assets/f080515d-00b5-41fb-9785-5852f214e3fe" />
+<img width="1902" height="931" alt="image" src="https://github.com/user-attachments/assets/4316ccc1-4119-4243-8ba7-8f0e3c73d48d" />
+<img width="1903" height="933" alt="image" src="https://github.com/user-attachments/assets/9422a08c-1558-4ced-a9ee-be8f68b46cd8" />
+<img width="1903" height="929" alt="image" src="https://github.com/user-attachments/assets/9efa5890-1f61-4104-8eb2-87494dfe0e2b" />
+(https://raw.githubusercontent.com/username/repo/main/docs/screenshot.png) *(Replace with your actual hosted image)*
 
 ## 🚀 Features
 
