@@ -7,7 +7,7 @@ A production-ready, portfolio-grade AI application that detects multiple emotion
 <img width="1902" height="931" alt="image" src="https://github.com/user-attachments/assets/4316ccc1-4119-4243-8ba7-8f0e3c73d48d" />
 <img width="1903" height="933" alt="image" src="https://github.com/user-attachments/assets/9422a08c-1558-4ced-a9ee-be8f68b46cd8" />
 <img width="1903" height="929" alt="image" src="https://github.com/user-attachments/assets/9efa5890-1f61-4104-8eb2-87494dfe0e2b" />
-(https://raw.githubusercontent.com/username/repo/main/docs/screenshot.png) *(Replace with your actual hosted image)*
+
 
 ## 🚀 Features
 
