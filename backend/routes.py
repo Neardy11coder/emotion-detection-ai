@@ -4,8 +4,8 @@ API Routes for Emotion Detection
 
 from fastapi import APIRouter, HTTPException, Query
 from pydantic import BaseModel
-from backend.model import emotion_model
-from backend.utils import generate_ai_suggestion
+from model import emotion_model
+from utils import generate_ai_suggestion
 from datetime import datetime
 import logging
 
