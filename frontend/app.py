@@ -19,7 +19,7 @@ from streamlit_mic_recorder import mic_recorder
 import plotly.express as px
 
 # --- Configuration ---
-API_BASE_URL = "http://127.0.0.1:8001"
+API_BASE_URL = "http://127.0.0.1:8000"
 st.set_page_config(
     page_title="Emotion Detection AI", 
     layout="wide", 

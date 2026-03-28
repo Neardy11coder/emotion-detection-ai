@@ -4,7 +4,7 @@ FastAPI Entry Point
 
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
-from routes import router
+from .routes import router
 import time
 import logging
 
